@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contagem Regressiva - Ano Novo 2027</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600&family=Playfair+Display:ital,wght@0,600;0,800;1,600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <canvas id="fireworks"></canvas>
+
+    <!-- Ecrã 1: Contagem Regressiva -->
+    <main class="container" id="main-screen">
+        <div class="glass-panel">
+            <p class="subtitle" id="subtitle-top">CONTAGEM REGRESSIVA PARA</p>
+            <h1 id="year-title">2027</h1>
+
+            <div id="countdown" class="countdown">
+                <div class="time-box">
+                    <span id="days">00</span>
+                    <small>Dias</small>
+                </div>
+                <div class="time-box">
+                    <span id="hours">00</span>
+                    <small>Horas</small>
+                </div>
+                <div class="time-box">
+                    <span id="minutes">00</span>
+                    <small>Minutos</small>
+                </div>
+                <div class="time-box">
+                    <span id="seconds">00</span>
+                    <small>Segundos</small>
+                </div>
+            </div>
+
+            <p id="message" class="message">Que venha um novo ciclo de conquistas!</p>
+            <button id="celebrate-btn" class="btn">Celebrar Agora ✨</button>
+        </div>
+    </main>
+
+    <!-- Ecrã 2: Janela de Celebração -->
+    <section class="modal-overlay hidden" id="celebration-modal">
+        <div class="glass-panel modal-box">
+            <button class="close-btn" id="close-modal" title="Voltar para contagem">&times;</button>
+
+            <p class="subtitle">FELIZ ANO NOVO</p>
+            <h2 class="modal-title">Bem-vindo a 2027! 🥂</h2>
+            <p class="modal-text" id="modal-quote">
+                Que este novo ano traga inovação, aprendizado, sucesso e grandes realizações para você e toda a equipe.
+            </p>
+
+            <div class="wish-area">
+                <input type="text" id="wish-input" placeholder="Escreve o teu maior desejo ou meta para 2027..." maxlength="80">
+                <button id="add-wish-btn" class="btn-small">Enviar Desejo ✨</button>
+            </div>
+
+            <div id="wish-display" class="wish-display"></div>
+
+            <!-- Duas filas centradas: 2 em cima e 2 em baixo -->
+            <div class="modal-actions">
+                <button id="combo-btn" class="btn-outline">Sortear Frase ✨</button>
+                <button id="back-btn" class="btn-outline">Voltar à Contagem</button>
+                <button id="copy-btn" class="btn-outline">Copiar Frase 📋</button>
+                <button id="ceu-form-btn" class="btn-outline">CEU & Tech 2027 ⚡</button>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
